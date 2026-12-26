@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.output/
+.wrangler/
+.tanstack/
+.vinxi/
+.oj-cache/
+coverage/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
